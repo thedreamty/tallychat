@@ -1,0 +1,52 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tally-core",
+    "crates/tally-connectors",
+    "crates/tally-engine",
+    "crates/tally-overlay",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.88"
+repository = "https://github.com/thedreamty/tallychat"
+description = "Studio-grade multi-platform stream chat and OBS overlay server in Rust"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+large_enum_variant = "warn"
+redundant_clone = "warn"
+
+[workspace.dependencies]
+async-trait = "0.1"
+axum = { version = "0.8", features = ["ws"] }
+chrono = { version = "0.4", features = ["serde"] }
+directories = "6"
+futures-util = "0.3"
+rand = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.35", features = ["bundled"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "fs", "net", "signal"] }
+tokio-tungstenite = { version = "0.26", features = ["rustls-tls-webpki-roots"] }
+tokio-util = "0.7"
+tower-http = { version = "0.6", features = ["cors", "fs"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+tally-core = { path = "crates/tally-core" }
+tally-connectors = { path = "crates/tally-connectors" }
+tally-engine = { path = "crates/tally-engine" }
+tally-overlay = { path = "crates/tally-overlay" }

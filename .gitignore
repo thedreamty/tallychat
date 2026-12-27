@@ -1,0 +1,19 @@
+# Rust build artifacts
+target/
+
+# Frontend dependencies & build output
+ui/node_modules/
+ui/dist/
+
+# Local runtime state & secrets
+*.db
+*.db-wal
+*.db-shm
+config.json
+.env
+.env.*
+
+# Logs & OS noise
+*.log
+.DS_Store
+Thumbs.db

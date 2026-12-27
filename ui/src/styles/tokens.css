@@ -1,0 +1,79 @@
+:root,
+[data-theme="dark"] {
+  --bg-ground: #111214;
+  --bg-panel: #181a1e;
+  --bg-inset: #202329;
+  --bg-hover: #262a31;
+  --border: #2c3038;
+  --border-strong: #3b414c;
+  --text-primary: #f2f0eb;
+  --text-muted: #a4a8b1;
+  --accent: #e0912b;
+  --accent-hover: #eba03f;
+  --accent-ink: #111214;
+  --accent-soft: rgba(224, 145, 43, 0.14);
+  --tally-live: #2fa866;
+  --tally-live-soft: rgba(47, 168, 102, 0.14);
+  --tally-error: #d9483b;
+  --tally-error-soft: rgba(217, 72, 59, 0.14);
+  --link-color: #8cc2f0;
+  --scrim: rgba(0, 0, 0, 0.62);
+  --shadow-drawer: -8px 0 28px rgba(0, 0, 0, 0.44);
+  --shadow-dialog: 0 18px 44px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-ground: #f4f2ed;
+  --bg-panel: #fcfbf8;
+  --bg-inset: #eae6dd;
+  --bg-hover: #e1dcd1;
+  --border: #d5cfc3;
+  --border-strong: #bdb5a6;
+  --text-primary: #18191c;
+  --text-muted: #575b66;
+  --accent: #b86a0e;
+  --accent-hover: #9f5a0a;
+  --accent-ink: #fcfbf8;
+  --accent-soft: rgba(184, 106, 14, 0.12);
+  --tally-live: #1d7a46;
+  --tally-live-soft: rgba(29, 122, 70, 0.12);
+  --tally-error: #b83227;
+  --tally-error-soft: rgba(184, 50, 39, 0.1);
+  --link-color: #1c5b9e;
+  --scrim: rgba(24, 25, 28, 0.42);
+  --shadow-drawer: -8px 0 28px rgba(24, 25, 28, 0.16);
+  --shadow-dialog: 0 18px 44px rgba(24, 25, 28, 0.18);
+  color-scheme: light;
+}
+
+:root {
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --radius-tag: 3px;
+  --radius-control: 7px;
+  --radius-dialog: 10px;
+  --titlebar-h: 42px;
+  --rail-width: 244px;
+  --rail-collapsed: 72px;
+  --inspector-width: 356px;
+  --bottom-nav-h: 68px;
+  --ui-font-base: 15.5px;
+  --ui-control-h: 40px;
+  --transition-fast: 140ms ease-out;
+}
+
+[data-scale="compact"] {
+  --ui-font-base: 14px;
+  --ui-control-h: 36px;
+}
+
+[data-scale="comfortable"] {
+  --ui-font-base: 15.5px;
+  --ui-control-h: 40px;
+}
+
+[data-scale="large"] {
+  --ui-font-base: 17px;
+  --ui-control-h: 44px;
+}
