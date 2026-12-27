@@ -118,7 +118,11 @@ mod tests {
             .and_then(|l| l.split_whitespace().nth(1))
             .and_then(|c| c.parse::<u16>().ok())
             .unwrap_or(500);
-        let body = text.split("\r\n\r\n").nth(1).unwrap_or("").to_owned();
+        let body = text
+            .split_once("\r\n\r\n")
+            .map(|(_, b)| b)
+            .unwrap_or("")
+            .to_owned();
         axum::response::Response::builder()
             .status(StatusCode::from_u16(status_code).expect("status"))
             .body(Body::from(body))
